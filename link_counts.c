@@ -43,7 +43,8 @@ void inc_counter(char *link) {
 
 int get_count(char *link){
   url_ht *url;
-  HASH_FIND(hh, urls, link, strlen(link), url);
+  /*HASH_FIND(hh, urls, link, strlen(link), url);*/
+  url = find(link);
   if (url == NULL){
     return 0;
   } else {
